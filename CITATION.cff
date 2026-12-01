@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "CUFP: Calibrated Uncertainty-Aware Failure Prediction for Spatial-Temporal Traffic and Autonomous Systems"
+authors:
+  - family-names: "DeepMind"
+    given-names: "Advanced Agentic Coding Team"
+    affiliation: "Google DeepMind"
+date-released: "2026-08-08"
+repository-code: "https://github.com/cufp-org/CUFP"
+keywords:
+  - "probabilistic forecasting"
+  - "spatial-temporal graphs"
+  - "conformal prediction"
+  - "quantile regression"
+  - "post-hoc recalibration"
+  - "UAV failure prediction"
+license: "MIT"

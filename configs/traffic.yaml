@@ -1,0 +1,36 @@
+batch_size: 32
+ensemble_m: 5
+gat:
+  heads: 8
+  hidden: 64
+  layers: 2
+history_len: 12
+horizon: 12
+loss_weights:
+  bce: 0.4
+  calibration: 0.2
+  pinball: 0.4
+lr: 0.001
+lstm:
+  hidden: 128
+  layers: 2
+max_epochs: 100
+patience: 10
+quantiles:
+- 0.1
+- 0.25
+- 0.5
+- 0.75
+- 0.9
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+tuned:
+  dropout: 0.2
+  hidden: 256
+  lr: 0.0013341865305551372
+  weight_decay: 3.6141611763059833e-06
+weight_decay: 0.0001

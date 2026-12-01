@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cufp"
+version = "0.1.0"
+description = "Calibrated Uncertainty-Aware Failure Prediction"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch",
+    "torch_geometric",
+    "numpy",
+    "pandas",
+    "h5py",
+    "tables",
+    "pyarrow",
+    "scipy",
+    "scikit-learn",
+    "statsmodels",
+    "matplotlib",
+    "seaborn",
+    "networkx",
+    "pyyaml",
+    "loguru",
+    "tqdm",
+    "optuna",
+    "pytest",
+    "rosbags"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,13 @@
+sample_rate_hz: 10
+window_s: 8
+horizon_steps: 50
+dropout_p: 0.2
+mc_passes: 50
+lstm:
+  layers: 2
+  hidden: 128
+batch_size: 64
+lr: 1.0e-3
+max_epochs: 100
+patience: 10
+seeds: [0, 1, 2, 3, 4]

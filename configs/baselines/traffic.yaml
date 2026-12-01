@@ -1,0 +1,21 @@
+history_len: 12
+horizon: 12
+quantiles: [0.1, 0.25, 0.5, 0.75, 0.9]
+gat:
+  layers: 2
+  heads: 8
+  hidden: 64
+lstm:
+  layers: 2
+  hidden: 128
+ensemble_m: 5
+batch_size: 32
+lr: 1.0e-3
+weight_decay: 1.0e-4
+max_epochs: 100
+patience: 10
+loss_weights:
+  pinball: 0.4
+  bce: 0.4
+  calibration: 0.2
+seeds: [0, 1, 2, 3, 4]
